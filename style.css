@@ -8,7 +8,7 @@
 body {
   background: linear-gradient(135deg, #dfe9f3, #ffffff);
   min-height: 100vh;
-  overflow: hidden;
+  overflow-x: hidden;
 }
 
 /* Main Container */
@@ -18,17 +18,17 @@ body {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  padding: 10px;
+  padding: 15px;
 }
 
 /* Logo Section */
 .logo {
   text-align: center;
-  margin-bottom: 20px;
+  margin-bottom: 15px;
 }
 
 .logo h1 {
-  font-size: 32px;
+  font-size: 28px;
   color: #0d8ddb;
   font-weight: 700;
 }
@@ -40,37 +40,34 @@ body {
 
 /* Card */
 .card {
-  width: 820px;
-  max-width: 100%;
-  min-height: 470px;
+  width: 720px;
+  max-width: 95%;
+  min-height: 420px;
   display: flex;
   background: #fff;
-  border-radius: 20px;
+  border-radius: 18px;
   overflow: hidden;
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
-  margin: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
 }
+
 /* Left Side */
 .left {
   width: 45%;
   background: #f8fbfd;
-  /* background-image: url('library-3.jpg'); */
-  position: relative;
-  object-fit: cover;
-  display: block;
 }
 
 .left img {
   width: 100%;
-  max-width: 450px;
   height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 /* Right Side */
 .right {
   width: 55%;
   background: #eaf3f8;
-  padding: 25px;
+  padding: 20px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -78,7 +75,7 @@ body {
 
 .right h2 {
   text-align: center;
-  font-size: 26px;
+  font-size: 24px;
   margin-bottom: 5px;
   color: #222;
 }
@@ -90,6 +87,12 @@ body {
 .right p {
   text-align: center;
   color: #666;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+/* Form Group */
+.form-group {
   margin-bottom: 12px;
 }
 
@@ -102,6 +105,11 @@ label {
   color: #333;
 }
 
+label i {
+  margin-right: 5px;
+  color: #1da1f2;
+}
+
 /* Inputs & Select */
 input,
 select {
@@ -111,8 +119,8 @@ select {
   border-radius: 8px;
   outline: none;
   font-size: 14px;
+  background: #fff;
   transition: 0.3s;
-  background: white;
 }
 
 input:focus,
@@ -121,48 +129,36 @@ select:focus {
   box-shadow: 0 0 8px rgba(29, 161, 242, 0.25);
 }
 
-/* Form Group */
-.form-group {
-  margin-top: 12px;
-  margin-bottom: 12px;
-}
-
+/* Password Box */
 .password-box {
   position: relative;
-  width: 100%;
 }
 
 .password-box input {
-  width: 100%;
-  padding: 12px 45px 12px 15px;
-  border: 1px solid #dcdcdc;
-  border-radius: 8px;
-  font-size: 15px;
-  outline: none;
+  padding-right: 42px;
 }
 
 .password-box #togglePassword {
   position: absolute;
-  right: 15px;
+  right: 12px;
   top: 50%;
   transform: translateY(-50%);
   font-size: 22px;
-  color: #666;
   cursor: pointer;
-  transition: 0.3s ease;
+  color: #666;
+  transition: 0.3s;
 }
 
 .password-box #togglePassword:hover {
-  color: #6c63ff;
-  transform: translateY(-50%) scale(1.1);
+  color: #1da1f2;
 }
 
-/* Checkbox */
+/* Remember Me */
 .check {
   display: flex;
   align-items: center;
   gap: 8px;
-  margin-top: 8px;
+  margin-top: 5px;
 }
 
 .check input {
@@ -200,7 +196,7 @@ select:focus {
   border: none;
   border-radius: 10px;
   background: linear-gradient(135deg, #1da1f2, #0d8ddb);
-  color: white;
+  color: #fff;
   font-size: 15px;
   font-weight: 600;
   cursor: pointer;
@@ -209,7 +205,7 @@ select:focus {
 
 .btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 20px rgba(13, 141, 219, 0.3);
+  box-shadow: 0 8px 18px rgba(13, 141, 219, 0.3);
 }
 
 /* Register */
@@ -218,27 +214,33 @@ select:focus {
   text-align: center;
   font-size: 14px;
   color: #555;
-  display: flex;
-  justify-content: space-evenly;
 }
 
 .extra a {
   color: #1da1f2;
   text-decoration: none;
   font-weight: 600;
+  margin-left: 5px;
 }
 
 .extra a:hover {
   text-decoration: underline;
 }
 
-/* Responsive */
-/* Responsive */
-@media (max-width: 900px) {
+/* Tablet */
+@media (max-width: 768px) {
+  .container {
+    padding: 15px;
+  }
+
+  .logo h1 {
+    font-size: 24px;
+  }
+
   .card {
     flex-direction: column;
     width: 100%;
-    max-width: 500px;
+    max-width: 420px;
     min-height: auto;
   }
 
@@ -248,27 +250,36 @@ select:focus {
   }
 
   .left {
-    height: 280px;
+    height: 220px;
   }
 
   .left img {
-    width: 100%;
     height: 100%;
-    object-fit: cover;
   }
 
   .right {
-    padding: 30px 25px;
+    padding: 18px;
+  }
+
+  .right h2 {
+    font-size: 22px;
+  }
+
+  .extra {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
   }
 }
 
-@media (max-width: 500px) {
+/* Mobile */
+@media (max-width: 480px) {
   .container {
     padding: 10px;
   }
 
   .logo h1 {
-    font-size: 22px;
+    font-size: 20px;
   }
 
   .logo p {
@@ -276,26 +287,35 @@ select:focus {
   }
 
   .card {
+    max-width: 100%;
     border-radius: 15px;
   }
 
   .left {
-    height: 220px;
+    height: 170px;
   }
 
   .right {
-    padding: 20px;
+    padding: 15px;
   }
 
   .right h2 {
-    font-size: 24px;
+    font-size: 20px;
+  }
+
+  .right p {
+    font-size: 13px;
   }
 
   input,
   select,
   .btn {
-    padding: 12px;
-    font-size: 14px;
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .btn {
+    padding: 11px;
   }
 
   .extra {
