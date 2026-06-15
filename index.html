@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System - Login</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Boxicons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Logo -->
+        <div class="logo">
+            <h1>Library Management System</h1>
+            <p>Smart Library, Better Tomorrow</p>
+        </div>
+
+        <!-- Login Card -->
+        <div class="card">
+
+            <!-- Left Section -->
+            <div class="left">
+                <img src="library-3.jpg" alt="Library Image">
+            </div>
+
+            <!-- Right Section -->
+            <div class="right">
+
+                <h2>Welcome <span>Back!</span></h2>
+                <p>Login to continue to your account</p>
+
+                <form action="#" method="post">
+
+                    <!-- Role -->
+                    <div class="form-group">
+                        <label for="role">
+                            <i class='bx bxs-id-card'></i>
+                            Login As
+                        </label>
+
+                        <select id="role" required>
+                            <option value="">👤 Select Role</option>
+                            <option value="admin">👑 Admin</option>
+                            <option value="user">🙋 User</option>
+                        </select>
+                    </div>
+
+                    <!-- Username -->
+                    <div class="form-group">
+                        <label for="username">
+                            <i class='bx bxs-user'></i>
+                            Username
+                        </label>
+
+                        <input type="text" id="username" placeholder="Enter Your Username" required>
+                    </div>
+
+                    <!-- Password -->
+                    <div class="form-group">
+                        <label for="password">
+                            <i class='bx bxs-lock-alt'></i>
+                            Password
+                        </label>
+
+                        <div class="password-box">
+                            <input type="password" id="password" placeholder="Enter Password" required>
+                            <i class='bx bx-show' id="togglePassword"></i>
+                        </div>
+                    </div>
+
+                    <!-- Remember Me -->
+                    <div class="check">
+                        <input type="checkbox" id="check">
+                        <label for="check">Remember Me</label>
+                    </div>
+
+                    <!-- Forgot Password -->
+                    <div class="forget">
+                        <a href="#">
+                            <i class='bx bxs-key'></i>
+                            Forgot Password?
+                        </a>
+                    </div>
+
+                    <!-- Login Button -->
+                    <button type="submit" class="btn">
+                        <i class='bx bx-log-in'></i>
+                        Login
+                    </button>
+
+                    <!-- Register Link -->
+                    <div class="extra">
+                        Don't have an account?
+                        <a href="#">
+                            <i class='bx bxs-user-plus'></i>
+                            Register Now
+                        </a>
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+        <script>
+                const togglePassword = document.querySelector('#togglePassword');
+                const password = document.querySelector('#password');
+                togglePassword.addEventListener('click', function (e) {
+                    // toggle the type attribute
+                    const type = password.getAttribute('type') === 'password' ? 'text' : 'password';
+                    password.setAttribute('type', type);
+                    // toggle the eye slash icon
+                    this.classList.toggle('bx-show');
+                    this.classList.toggle('bx-hide');
+                });            
+
+        </script>
+
+</html>

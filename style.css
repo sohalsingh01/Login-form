@@ -1,0 +1,304 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #dfe9f3, #ffffff);
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* Main Container */
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+/* Logo Section */
+.logo {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.logo h1 {
+  font-size: 32px;
+  color: #0d8ddb;
+  font-weight: 700;
+}
+
+.logo p {
+  color: #666;
+  font-size: 14px;
+}
+
+/* Card */
+.card {
+  width: 820px;
+  max-width: 100%;
+  min-height: 470px;
+  display: flex;
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+  margin: 10px;
+}
+/* Left Side */
+.left {
+  width: 45%;
+  background: #f8fbfd;
+  /* background-image: url('library-3.jpg'); */
+  position: relative;
+  object-fit: cover;
+  display: block;
+}
+
+.left img {
+  width: 100%;
+  max-width: 450px;
+  height: 100%;
+}
+
+/* Right Side */
+.right {
+  width: 55%;
+  background: #eaf3f8;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.right h2 {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 5px;
+  color: #222;
+}
+
+.right h2 span {
+  color: #1da1f2;
+}
+
+.right p {
+  text-align: center;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* Inputs & Select */
+input,
+select {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #d6d6d6;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+  background: white;
+}
+
+input:focus,
+select:focus {
+  border-color: #1da1f2;
+  box-shadow: 0 0 8px rgba(29, 161, 242, 0.25);
+}
+
+/* Form Group */
+.form-group {
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+
+.password-box {
+  position: relative;
+  width: 100%;
+}
+
+.password-box input {
+  width: 100%;
+  padding: 12px 45px 12px 15px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.password-box #togglePassword {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 22px;
+  color: #666;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.password-box #togglePassword:hover {
+  color: #6c63ff;
+  transform: translateY(-50%) scale(1.1);
+}
+
+/* Checkbox */
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.check input {
+  width: auto;
+  cursor: pointer;
+}
+
+.check label {
+  margin: 0;
+  cursor: pointer;
+}
+
+/* Forgot Password */
+.forget {
+  text-align: right;
+  margin-top: 8px;
+}
+
+.forget a {
+  color: #1da1f2;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.forget a:hover {
+  text-decoration: underline;
+}
+
+/* Button */
+.btn {
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #1da1f2, #0d8ddb);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(13, 141, 219, 0.3);
+}
+
+/* Register */
+.extra {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.extra a {
+  color: #1da1f2;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.extra a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+/* Responsive */
+@media (max-width: 900px) {
+  .card {
+    flex-direction: column;
+    width: 100%;
+    max-width: 500px;
+    min-height: auto;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+  }
+
+  .left {
+    height: 280px;
+  }
+
+  .left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .right {
+    padding: 30px 25px;
+  }
+}
+
+@media (max-width: 500px) {
+  .container {
+    padding: 10px;
+  }
+
+  .logo h1 {
+    font-size: 22px;
+  }
+
+  .logo p {
+    font-size: 12px;
+  }
+
+  .card {
+    border-radius: 15px;
+  }
+
+  .left {
+    height: 220px;
+  }
+
+  .right {
+    padding: 20px;
+  }
+
+  .right h2 {
+    font-size: 24px;
+  }
+
+  input,
+  select,
+  .btn {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .extra {
+    font-size: 13px;
+  }
+}
