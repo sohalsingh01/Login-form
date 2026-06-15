@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,7 +11,6 @@
     <!-- Boxicons -->
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
 
-    <!-- CSS File -->
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -22,7 +20,10 @@
 
         <!-- Logo -->
         <div class="logo">
-            <h1>Library Management System</h1>
+            <h1>
+                <i class="bx bx-book-open"></i>
+                Library Management System
+            </h1>
             <p>Smart Library, Better Tomorrow</p>
         </div>
 
@@ -31,7 +32,8 @@
 
             <!-- Left Section -->
             <div class="left">
-                <img src="library-3.jpg" alt="Library Image">
+                <img src="library.jpg" alt="Library Image" class="desktop-img">
+                <img src="library.png" alt="Library Image" class="mobile-img">
             </div>
 
             <!-- Right Section -->
@@ -116,19 +118,23 @@
 
     </div>
 
+    <script>
+        const togglePassword = document.querySelector('#togglePassword');
+        const password = document.querySelector('#password');
+
+        togglePassword.addEventListener('click', function () {
+
+            const type =
+                password.getAttribute('type') === 'password'
+                    ? 'text'
+                    : 'password';
+
+            password.setAttribute('type', type);
+
+            this.classList.toggle('bx-show');
+            this.classList.toggle('bx-hide');
+        });
+    </script>
+
 </body>
-        <script>
-                const togglePassword = document.querySelector('#togglePassword');
-                const password = document.querySelector('#password');
-                togglePassword.addEventListener('click', function (e) {
-                    // toggle the type attribute
-                    const type = password.getAttribute('type') === 'password' ? 'text' : 'password';
-                    password.setAttribute('type', type);
-                    // toggle the eye slash icon
-                    this.classList.toggle('bx-show');
-                    this.classList.toggle('bx-hide');
-                });            
-
-        </script>
-
 </html>
